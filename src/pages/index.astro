@@ -17,7 +17,7 @@ const anciens = reste.slice(2, 12);
 const DIX_JOURS = 10 * 24 * 3600 * 1000;
 const speciale = (await editionsSpeciales()).find((s) => jour.data.date.getTime() - s.data.date.getTime() < DIX_JOURS);
 
-const description = 'Les nouvelles de l’IA générative (texte, images, vidéos) en un cru quotidien, à lire le temps d’une tasse.';
+const description = 'Les nouvelles de l’IA générative (texte, images, vidéos) en un cru quotidien, à découvrir le temps d’une tasse.';
 const jsonld = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
@@ -38,7 +38,7 @@ const jsonld = {
       <div class="chapeau" set:html={chapeauHtml(jour)} />
       <Themes themes={jour.data.themes} />
       <p class="action">
-        <a class="lien-fort" href={lienCru(jour)}>Lire le cru <span aria-hidden="true">→</span></a>
+        <a class="lien-fort" href={lienCru(jour)}>Découvrir le cru <span aria-hidden="true">→</span></a>
         <span class="duree">{minutesLecture(jour)}&nbsp;min de lecture</span>
       </p>
     </div>
